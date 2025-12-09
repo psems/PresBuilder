@@ -1,0 +1,49 @@
+# Build outputs
+bin/
+obj/
+*.nupkg
+*.snupkg
+
+# NuGet
+packages/
+.nuget/
+
+# PowerShell
+*.ps1xml
+*.psc1
+*.psd1.bak
+*.psdb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Office
+~$*
+*.tmp
+
+# Output files (examples)
+Examples/Output/
+
+# OS files
+.env
+.env.local
+
+# Test outputs
+Tests/Output/
+Tests/*.pptx
+test_*.pptx
+demo.pptx
+
